@@ -1,0 +1,138 @@
+[
+  {
+    "file": "orders_clean.csv",
+    "rows": 40,
+    "rounds": [],
+    "clean": 40,
+    "dlq": 0
+  },
+  {
+    "file": "orders_mixed_dates.csv",
+    "rows": 40,
+    "rounds": [
+      {
+        "applied": [
+          {
+            "op": "parse_dates",
+            "column": "order_date",
+            "formats": [
+              "%d.%m.%Y",
+              "%b %d, %Y"
+            ]
+          }
+        ],
+        "rejected": [],
+        "notes": "Parsed order_date values using two observed formats: day.month.year and abbreviated month day, year. No other columns required repair."
+      }
+    ],
+    "clean": 40,
+    "dlq": 0
+  },
+  {
+    "file": "orders_prices.csv",
+    "rows": 40,
+    "rounds": [
+      {
+        "applied": [
+          {
+            "op": "parse_number",
+            "column": "unit_price",
+            "remove": [
+              "$"
+            ],
+            "thousands_separator": ",",
+            "decimal_separator": "."
+          }
+        ],
+        "rejected": [],
+        "notes": "Removed leading $ sign and commas used as thousands separators from unit_price so it matches schema (numeric with '.' decimal and no symbols)."
+      }
+    ],
+    "clean": 40,
+    "dlq": 0
+  },
+  {
+    "file": "orders_renamed.csv",
+    "rows": 40,
+    "rounds": [
+      {
+        "applied": [
+          {
+            "op": "rename_column",
+            "source": "email",
+            "target": "customer_email"
+          },
+          {
+            "op": "rename_column",
+            "source": "qty",
+            "target": "quantity"
+          },
+          {
+            "op": "rename_column",
+            "source": "price",
+            "target": "unit_price"
+          }
+        ],
+        "rejected": [],
+        "notes": "Renamed unrecognized columns to match schema: email\u2192customer_email, qty\u2192quantity, price\u2192unit_price. No other formatting issues detected."
+      }
+    ],
+    "clean": 40,
+    "dlq": 0
+  },
+  {
+    "file": "orders_status.csv",
+    "rows": 40,
+    "rounds": [
+      {
+        "applied": [
+          {
+            "op": "normalize_text",
+            "column": "status",
+            "lowercase": true,
+            "strip": true
+          },
+          {
+            "op": "map_values",
+            "column": "status",
+            "mappings": [
+              {
+                "from_value": "canceled",
+                "to_value": "cancelled"
+              },
+              {
+                "from_value": "awaiting",
+                "to_value": "pending"
+              },
+              {
+                "from_value": "in transit",
+                "to_value": "shipped"
+              },
+              {
+                "from_value": "delivered",
+                "to_value": "delivered"
+              }
+            ]
+          }
+        ],
+        "rejected": [],
+        "notes": "Normalized status values by stripping whitespace and lowercasing, then mapped known variants to the allowed status values (pending, shipped, delivered, cancelled)."
+      }
+    ],
+    "clean": 40,
+    "dlq": 0
+  },
+  {
+    "file": "orders_unfixable.csv",
+    "rows": 40,
+    "rounds": [
+      {
+        "applied": [],
+        "rejected": [],
+        "notes": "No safe repairs: empty order_id, duplicate order_id, invalid email, invalid date, negative quantity cannot be fixed automatically."
+      }
+    ],
+    "clean": 35,
+    "dlq": 5
+  }
+]

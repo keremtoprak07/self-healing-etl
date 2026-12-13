@@ -1,0 +1,6 @@
+order_id,customer_email,order_date,quantity,unit_price,status,_reason
+BK-0003,customer872@example.com,2026-10-01,-2,2862.65,cancelled,quantity: greater_than(0)
+,customer925@example.com,2026-01-15,1,976.50,pending,order_id: missing or not in the expected format
+BK-0010,customer237@example.com,2026-08-25,5,1381.41,pending,order_id: field_uniqueness
+BK-0015,not-an-email,2026-07-16,8,324.43,cancelled,customer_email: missing or not in the expected format
+BK-0019,customer794@example.com,2026-02-30,6,660.92,shipped,order_date: missing or not in the expected format

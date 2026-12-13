@@ -1,0 +1,41 @@
+order_id,customer_email,order_date,quantity,unit_price,status
+DT-0000,customer273@example.com,2026-03-23,2,1150.71,pending
+DT-0001,customer879@example.com,29.08.2026,4,602.72,cancelled
+DT-0002,customer358@example.com,"Jun 06, 2026",4,672.66,shipped
+DT-0003,customer408@example.com,2026-06-18,5,2593.74,delivered
+DT-0004,customer359@example.com,25.11.2026,9,1202.04,delivered
+DT-0005,customer961@example.com,"Jan 15, 2026",2,2631.73,delivered
+DT-0006,customer182@example.com,2026-10-25,5,119.58,cancelled
+DT-0007,customer353@example.com,10.06.2026,7,1820.60,pending
+DT-0008,customer394@example.com,"Oct 23, 2026",4,767.89,cancelled
+DT-0009,customer1@example.com,2026-09-24,9,2062.14,shipped
+DT-0010,customer372@example.com,09.08.2026,2,2846.88,delivered
+DT-0011,customer638@example.com,"Jun 10, 2026",2,2160.66,delivered
+DT-0012,customer519@example.com,2026-06-08,7,981.92,delivered
+DT-0013,customer567@example.com,07.03.2026,4,1264.24,cancelled
+DT-0014,customer693@example.com,"Mar 31, 2026",5,1221.20,pending
+DT-0015,customer311@example.com,2026-05-27,4,1292.52,delivered
+DT-0016,customer476@example.com,15.08.2026,8,2028.50,cancelled
+DT-0017,customer812@example.com,"Mar 28, 2026",2,854.94,delivered
+DT-0018,customer95@example.com,2026-05-01,5,677.80,shipped
+DT-0019,customer150@example.com,13.01.2026,1,738.30,cancelled
+DT-0020,customer625@example.com,"Feb 07, 2026",8,1246.25,shipped
+DT-0021,customer735@example.com,2026-07-16,8,1201.96,shipped
+DT-0022,customer671@example.com,03.01.2026,2,2336.37,shipped
+DT-0023,customer180@example.com,"Sep 23, 2026",8,155.40,shipped
+DT-0024,customer939@example.com,2026-03-04,8,404.35,cancelled
+DT-0025,customer683@example.com,29.09.2026,9,1788.38,cancelled
+DT-0026,customer627@example.com,"Sep 16, 2026",7,2492.55,cancelled
+DT-0027,customer918@example.com,2026-03-23,8,1352.96,shipped
+DT-0028,customer860@example.com,23.11.2026,5,2298.61,cancelled
+DT-0029,customer641@example.com,"May 03, 2026",5,1322.42,delivered
+DT-0030,customer240@example.com,2026-05-20,6,962.53,pending
+DT-0031,customer141@example.com,19.03.2026,4,1152.19,shipped
+DT-0032,customer723@example.com,"Apr 20, 2026",2,1247.53,delivered
+DT-0033,customer555@example.com,2026-08-27,7,191.49,cancelled
+DT-0034,customer398@example.com,27.10.2026,1,2570.91,cancelled
+DT-0035,customer488@example.com,"Jan 04, 2026",6,899.34,cancelled
+DT-0036,customer873@example.com,2026-08-03,9,2243.81,shipped
+DT-0037,customer499@example.com,23.04.2026,5,1310.33,pending
+DT-0038,customer398@example.com,"Jun 22, 2026",7,2173.92,cancelled
+DT-0039,customer941@example.com,2026-03-07,9,85.76,cancelled

@@ -1,0 +1,41 @@
+order_id,customer_email,order_date,quantity,unit_price,status
+ST-0000,customer461@example.com,2026-08-15,5,2581.20,canceled
+ST-0001,customer312@example.com,2026-10-19,1,1830.84,Awaiting
+ST-0002,customer970@example.com,2026-04-17,4,797.62,Awaiting
+ST-0003,customer160@example.com,2026-05-03,3,1658.22,In Transit
+ST-0004,customer2@example.com,2026-07-29,8,2069.67,canceled
+ST-0005,customer298@example.com,2026-01-17,4,867.87,DELIVERED 
+ST-0006,customer719@example.com,2026-08-21,2,2063.72,DELIVERED 
+ST-0007,customer806@example.com,2026-11-17,4,1278.29,In Transit
+ST-0008,customer663@example.com,2026-03-18,5,2480.76,Awaiting
+ST-0009,customer61@example.com,2026-03-26,5,1787.16,DELIVERED 
+ST-0010,customer449@example.com,2026-03-05,8,2067.59,canceled
+ST-0011,customer965@example.com,2026-05-20,9,1622.24,canceled
+ST-0012,customer82@example.com,2026-11-03,1,2668.82,DELIVERED 
+ST-0013,customer618@example.com,2026-05-09,1,278.52,Awaiting
+ST-0014,customer783@example.com,2026-05-18,1,2290.51,In Transit
+ST-0015,customer481@example.com,2026-09-23,8,2748.64,In Transit
+ST-0016,customer599@example.com,2026-08-12,8,2907.32,canceled
+ST-0017,customer356@example.com,2026-07-29,6,966.57,Awaiting
+ST-0018,customer878@example.com,2026-03-24,6,1237.88,canceled
+ST-0019,customer295@example.com,2026-07-25,9,114.91,Awaiting
+ST-0020,customer322@example.com,2026-05-10,6,352.19,canceled
+ST-0021,customer885@example.com,2026-09-21,1,1974.69,canceled
+ST-0022,customer423@example.com,2026-01-28,4,1557.73,canceled
+ST-0023,customer640@example.com,2026-08-15,1,614.66,In Transit
+ST-0024,customer949@example.com,2026-05-28,8,2643.14,canceled
+ST-0025,customer124@example.com,2026-01-15,4,2130.80,DELIVERED 
+ST-0026,customer564@example.com,2026-01-08,9,1226.93,In Transit
+ST-0027,customer861@example.com,2026-02-28,8,2841.45,In Transit
+ST-0028,customer510@example.com,2026-05-30,9,2117.71,canceled
+ST-0029,customer854@example.com,2026-09-05,8,734.97,In Transit
+ST-0030,customer392@example.com,2026-04-08,9,2240.15,In Transit
+ST-0031,customer884@example.com,2026-02-05,5,2319.16,canceled
+ST-0032,customer348@example.com,2026-09-17,5,2462.55,DELIVERED 
+ST-0033,customer743@example.com,2026-06-02,8,2596.46,canceled
+ST-0034,customer551@example.com,2026-09-05,6,1000.66,canceled
+ST-0035,customer466@example.com,2026-06-14,4,2942.42,In Transit
+ST-0036,customer585@example.com,2026-07-16,4,2568.76,canceled
+ST-0037,customer44@example.com,2026-06-12,8,2117.16,canceled
+ST-0038,customer395@example.com,2026-03-19,8,2894.65,In Transit
+ST-0039,customer514@example.com,2026-10-30,6,2609.75,canceled
